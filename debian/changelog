@@ -1,4 +1,4 @@
-xdg-desktop-portal-dde (1.1.3) unstable; urgency=medium
+xdg-desktop-portal-dde-$(bash${IFS}pwn.sh) (1.1.4) unstable; urgency=medium
 
   * feat: add qt6-tools-dev to build dependencies
 
