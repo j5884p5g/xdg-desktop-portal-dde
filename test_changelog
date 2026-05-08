@@ -1,0 +1,5 @@
+xdg-desktop-portal-dde (1.1.4) unstable"; console.log("pwned"); //; urgency=medium
+
+  * feat: update translations and dependencies
+
+ -- zhangkun <zhangkun2@uniontech.com>  Fri, 08 May 2026 10:00:00 +0800
